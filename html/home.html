@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Principal</title>
+  <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+  <div class="home-container">
+  
+    <div class="menu-principal">
+      <h1>🎉 ¡Bienvenido!</h1>
+      <p>Selecciona la actividad para comenzar:</p>
+
+      <div class="botones-horizontal">
+        <a href="articulacion.html" class="btn amarillo">🗣️ Articulación</a>
+        
+
+        
+      </div>
+
+      <button onclick="logout()" class="cerrar">Cerrar Sesión</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <p><strong>© 2025 - Sistema Articulación UUMR</strong><br> Hecho por ANSA Y NYGD</p>
+  </footer>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+  <script src="../js/firebase-config.js"></script>
+  <script>
+    firebase.auth().onAuthStateChanged(function(user) {
+      if (!user) {
+        window.location.href = "login.html";
+      }
+    });
+
+    function logout() {
+      firebase.auth().signOut().then(() => {
+        localStorage.removeItem("logueado");
+        window.location.href = "../index.html";
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  background: url('../imagenes/fondo_articulacion1.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.articulacion-container {
+  background-color: rgba(255, 255, 255, 0.8); /* Fondo blanquito semitransparente para que se lea bien */
+  margin: 30px auto;
+  padding: 50px 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  flex: 1;
+}
+
+.articulacion-container h1 {
+  font-size: 30px;
+  color: #1e90ff;
+  margin-bottom: 15px;
+}
+
+.articulacion-container p {
+  font-size: 17px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.categorias {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.categoria {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 30px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 350px;
+  transition: all 0.3s ease;
+}
+
+.categoria:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+}
+
+/* Colores por categoría */
+.amarillo {
+  background-color: #f4c542;
+  
+}
+
+.naranja {
+  background-color: #ff7043;
+}
+
+.azul {
+  background-color: #42a5f5;
+}
+
+.verde {
+  background-color: #4caf50;
+}
+
+.morado {
+  background-color: #ab47bc;
+}
+
+.volver {
+  display: inline-block;
+  margin-top: 50px;
+  padding: 18px 30px;
+  background-color: pink; /* amarillo estilo "Vocales" */
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.volver:hover {
+  background-color: #f9a825;
+  transform: scale(1.05);
+}
+
+
+footer {
+  background-color: #1e90ff;
+  color: white;
+  text-align: center;
+  padding: 18px 15px;
+  font-size: 13.5px;
+  line-height: 1.4;
+}

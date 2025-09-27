@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e9f3fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  #intro, #seleccion-sonidos, #ejercicio {
+    text-align: center;
+    padding: 40px 20px;
+    flex: 1;
+  }
+  
+  h1 {
+    font-size: 38px;
+    color: #1e90ff;
+    margin-bottom: 10px;
+  }
+  
+  h2 {
+    font-size: 28px;
+    color: #1e90ff;
+    margin-bottom: 20px;
+  }
+  
+  #intro p {
+    font-size: 25px;
+    margin-bottom: 30px;
+  }
+  
+  button {
+    padding: 30px 30px;
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 30px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #007acc;
+  }
+  
+  .boton-articulacion {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 30px 30px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    border-radius: 10px;
+  }
+  
+  .boton-articulacion:hover {
+    background-color: #388e3c;
+  }
+  
+  .vocales-opciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    justify-content: center;
+    margin-top: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .btn-vocal {
+    padding: 20px;
+    font-size: 26px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    color: white;
+    width: 100%;
+  }
+  
+  .letra-l  { background-color: #f48fb1; }
+  .letra-ll { background-color: #81d4fa; }
+  .letra-r  { background-color: #aed581; }
+  .letra-rr { background-color: #ce93d8; }
+  
+  .btn-vocal:hover {
+    transform: scale(1.05);
+  }
+  
+  .contenedor-ejercicio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 30px 0;
+  }
+  
+  .contenedor-ejercicio img {
+    width: 220px;
+    height: 220px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+  
+  .info-ejercicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  #letra-sonido {
+    font-size: 80px;
+    font-weight: bold;
+    color: #ff5722;
+  }
+  
+  .info-ejercicio button {
+    margin-top: 20px;
+    padding: 20px 40px;
+    font-size: 24px;
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+  }
+  
+  .opciones {
+    margin-top: 20px;
+  }
+  
+  .correcto {
+    background-color: #00cc66;
+  }
+  
+  .incorrecto {
+    background-color: #a733ff;
+  }
+  
+  .correcto:hover {
+    background-color: #00994d;
+  }
+  
+  .incorrecto:hover {
+    background-color: #cc0000;
+  }
+  
+  #feedback {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  footer {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 18px 15px;
+    font-size: 14px;
+  }
+  
+  @media (max-width: 768px) {
+    .contenedor-ejercicio {
+      flex-direction: column;
+    }
+  
+    .btn-vocal {
+      width: 90%;
+    }
+  }
+  

@@ -1,0 +1,191 @@
+/* 🌟 Fondo general */
+body {
+  background: url('../imagenes/home2.jpg') no-repeat center top;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Contenedor principal */
+.home-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px 20px 20px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+/* Menú principal */
+.menu-principal {
+  max-width: 340px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.menu-principal h1 {
+  font-size: 28px;
+  color: #0077cc;
+  margin-bottom: 10px;
+}
+
+.menu-principal p {
+  margin-bottom: 25px;
+  font-size: 17px;
+}
+
+.botones-horizontal {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 16px;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.btn.amarillo {
+  background-color: #07b44c;
+}
+
+.btn.rojo {
+  background-color: #e74c3c;
+}
+
+.btn.azul {
+  background-color: #3498db;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.cerrar {
+  background-color: #e3a126;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  margin-top: 30px;
+  width: 100%;
+}
+
+footer {
+  background-color: #1e90ff;
+  color: white;
+  text-align: center;
+  padding: 18px 15px;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+/* 🔥 AJUSTES RESPONSIVOS */
+
+/* 📱 Ajustes para celulares pequeños */
+@media (max-width: 767px) {
+  body {
+    background-position: center top;
+    background-size: contain;
+  }
+
+  .menu-principal {
+    max-width: 90%;
+    padding: 20px 15px;
+    background: rgba(255, 255, 255, 0.8);
+  }
+
+  .menu-principal h1 {
+    font-size: 24px;
+  }
+
+  .menu-principal p {
+    font-size: 15px;
+  }
+
+  .btn {
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  .cerrar {
+    font-size: 15px;
+  }
+
+  footer {
+    font-size: 12px;
+    padding: 15px 10px;
+  }
+}
+
+/* 📲 Ajustes para tablets medianas */
+@media (min-width: 768px) and (max-width: 1023px) {
+  body {
+    background-position: center top;
+    background-size: cover;
+  }
+
+  .menu-principal {
+    max-width: 350px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.6);
+  }
+
+  .menu-principal h1 {
+    font-size: 26px;
+  }
+
+  .menu-principal p {
+    font-size: 16px;
+  }
+
+  .btn {
+    font-size: 20px;
+    padding: 16px;
+  }
+}
+
+/* 🖥️ Ajustes para laptops y computadoras grandes */
+@media (min-width: 1024px) {
+  body {
+    background-position: center top;
+    background-size: cover;
+  }
+
+  .menu-principal {
+    max-width: 380px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.5);
+  }
+
+  .menu-principal h1 {
+    font-size: 30px;
+  }
+
+  .menu-principal p {
+    font-size: 18px;
+  }
+
+  .btn {
+    font-size: 22px;
+    padding: 18px;
+  }
+}

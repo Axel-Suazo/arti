@@ -1,0 +1,231 @@
+/* ╔══════════════════════════════╗
+   ║           ESTILOS BASE        ║
+   ╚══════════════════════════════╝ */
+   body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  #intro, #seleccion-sonidos, #ejercicio {
+    text-align: center;
+    padding: 40px 20px;
+    flex: 1;
+  }
+  
+  h1 {
+    font-size: 38px;
+    color: #1e90ff;
+    margin-bottom: 10px;
+  }
+  
+  h2 {
+    font-size: 28px;
+    color: #1e90ff;
+    margin-bottom: 20px;
+  }
+  
+  #intro p {
+    font-size: 25px;
+    margin-bottom: 30px;
+  }
+  
+  /* ╔══════════════════════════════╗
+     ║       BOTONES GENERALES       ║
+     ╚══════════════════════════════╝ */
+  button {
+    padding: 30px 30px;
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 30px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #007acc;
+  }
+  
+  /* Botón de categorías */
+  .boton-articulacion {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 30px 30px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+  }
+  
+  .boton-articulacion:hover {
+    background-color: #388e3c;
+  }
+  
+  /* Botón de siguiente ejercicio */
+  .btn-siguiente {
+    margin-top: 15px;
+    padding: 30px 30px;
+    background-color: #00bfff;
+    color: white;
+    font-size: 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .btn-siguiente:hover {
+    background-color: #007acc;
+  }
+  
+  /* ╔══════════════════════════════╗
+     ║       BOTONES DE SELECCIÓN    ║
+     ╚══════════════════════════════╝ */
+ /* Botones de selección organizados en dos columnas */
+.vocales-opciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    justify-content: center;
+    margin-top: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* Botón general de letras/sonidos */
+  .btn-vocal {
+    padding: 20px;
+    font-size: 26px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    color: white;
+    width: 100%;
+  }
+  
+  /* Colores personalizados */
+  .letra-p { background-color: #ffb347; }   /* naranja claro */
+  .letra-b { background-color: #4db8ff; }   /* celeste */
+  .letra-t { background-color: #ff6666; }   /* rojo claro */
+  .letra-d { background-color: #66cc66; }   /* verde claro */
+  .letra-k { background-color: #9966cc; }   /* morado */
+  .letra-g { background-color: #f4c542; }   /* amarillo */
+  
+  /* Hover con efecto leve */
+  .btn-vocal:hover {
+    transform: scale(1.05);
+  }
+  
+  /* ╔══════════════════════════════╗
+     ║        EJERCICIO VISUAL       ║
+     ╚══════════════════════════════╝ */
+  .contenedor-ejercicio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 30px 0;
+  }
+  
+  .contenedor-ejercicio img {
+    width: 220px;
+    height: 220px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+  
+  .info-ejercicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  #letra-sonido {
+    font-size: 80px;
+    font-weight: bold;
+    color: #ff5722;
+  }
+  
+  .info-ejercicio button {
+    margin-top: 20px;
+    padding: 20px 40px;
+    font-size: 24px;
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .info-ejercicio button:hover {
+    background-color: #007acc;
+  }
+  
+  /* ╔══════════════════════════════╗
+     ║        OPCIONES Y FEEDBACK     ║
+     ╚══════════════════════════════╝ */
+  .opciones {
+    margin-top: 20px;
+  }
+  
+  .correcto {
+    background-color: #00cc66;
+  }
+  
+  .incorrecto {
+    background-color: #a733ff;
+  }
+  
+  .correcto:hover {
+    background-color: #00994d;
+  }
+  
+  .incorrecto:hover {
+    background-color: #cc0000;
+  }
+  
+  #feedback {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  /* ╔══════════════════════════════╗
+     ║             FOOTER            ║
+     ╚══════════════════════════════╝ */
+  footer {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 18px 15px;
+    font-size: 14px;
+  }
+  
+  /* ╔══════════════════════════════╗
+     ║           RESPONSIVE          ║
+     ╚══════════════════════════════╝ */
+  @media (max-width: 768px) {
+    .contenedor-ejercicio {
+      flex-direction: column;
+    }
+  
+    .btn-vocal {
+      width: 90%;
+    }
+  }
+  

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Articulación por Sonidos</title>
+  <link rel="stylesheet" href="../css/oclúsivos.css" />
+</head>
+<body>
+
+  <!-- PANTALLA INICIO -->
+  <div id="intro">
+    <h1>🔊 Sonidos Oclusivos</h1>
+    <p>En este juego aprenderás a reconocer y pronunciar palabras que comienzan con P, B, T, D, K y G.</p>
+    <button onclick="mostrarSeleccion()">¡Empezar ejercicios!</button>
+    <br><br>
+    <a href="articulacion.html" class="boton-articulacion">🎤 Ir a Articulación por Categorías</a>
+  </div>
+
+  <!-- PANTALLA DE SELECCIÓN -->
+  <div id="seleccion-sonidos" style="display: none;">
+    <h2>Selecciona una letra para comenzar:</h2>
+    <div class="vocales-opciones">
+      <button class="btn-vocal letra-p" onclick="seleccionarLetra('P')">Letra P</button>
+      <button class="btn-vocal letra-b" onclick="seleccionarLetra('B')">Letra B</button>
+      <button class="btn-vocal letra-t" onclick="seleccionarLetra('T')">Letra T</button>
+      <button class="btn-vocal letra-d" onclick="seleccionarLetra('D')">Letra D</button>
+      <button class="btn-vocal letra-k" onclick="seleccionarLetra('K')">Letra K</button>
+      <button class="btn-vocal letra-g" onclick="seleccionarLetra('G')">Letra G</button>
+    </div>
+  </div>
+
+  <!-- PANTALLA EJERCICIO -->
+  <div id="ejercicio" style="display: none;">
+    <h2 id="progreso">Ejercicio 1 de 5</h2>
+    <div class="contenedor-ejercicio">
+      <img id="img-ejercicio" src="" alt="Imagen de ejercicio" />
+      <div class="info-ejercicio">
+        <h3 id="letra-sonido">P</h3>
+        <button onclick="reproducirSonido()">🔊 Escuchar sonido</button>
+      </div>
+    </div>
+    <div class="opciones">
+      <button class="correcto" onclick="responder(true)"> Correcto</button>
+      <button class="incorrecto" onclick="responder(false)"> Incorrecto</button>
+    </div>
+    <p id="feedback"></p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>© 2025 - Sistema Articulación UUMR</strong><br> Hecho por ANSA Y NYGD</p>
+  </footer>
+
+  <!-- AUDIOS Y LIBRERÍAS -->
+  <audio id="audio-sonido"></audio>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="../js/oclúsivos.js"></script>
+
+</body>
+</html>

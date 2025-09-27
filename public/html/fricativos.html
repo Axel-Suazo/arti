@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fricativos</title>
+  <link rel="stylesheet" href="..//css/fricativos.css" />
+</head>
+<body>
+
+  <!-- PANTALLA INICIO -->
+  <div id="intro">
+    <h1>🌬️ Sonidos Fricativos y Africados</h1>
+    <p>En este juego aprenderás a reconocer y pronunciar palabras que comienzan con F, S, Z, J y CH.</p>
+    <button onclick="mostrarSeleccion()">¡Empezar ejercicios!</button>
+    <br><br>
+    <a href="articulacion.html" class="boton-articulacion">🎤 Ir a Articulación por Categorías</a>
+  </div>
+
+  <!-- PANTALLA DE SELECCIÓN -->
+  <div id="seleccion-sonidos" style="display: none;">
+    <h2>Selecciona una letra para comenzar:</h2>
+    <div class="vocales-opciones">
+      <button class="btn-vocal letra-f" onclick="seleccionarLetra('F')">Letra F</button>
+      <button class="btn-vocal letra-s" onclick="seleccionarLetra('S')">Letra S</button>
+      <button class="btn-vocal letra-z" onclick="seleccionarLetra('Z')">Letra Z</button>
+      <button class="btn-vocal letra-j" onclick="seleccionarLetra('J')">Letra J</button>
+      <button class="btn-vocal letra-ch" onclick="seleccionarLetra('CH')">Letra CH</button>
+    </div>
+  </div>
+
+  <!-- PANTALLA EJERCICIO -->
+  <div id="ejercicio" style="display: none;">
+    <h2 id="progreso">Ejercicio 1 de 5</h2>
+    <div class="contenedor-ejercicio">
+      <img id="img-ejercicio" src="" alt="Imagen de ejercicio" />
+      <div class="info-ejercicio">
+        <h3 id="letra-sonido">F</h3>
+        <button onclick="reproducirSonido()">🔊 Escuchar sonido</button>
+      </div>
+    </div>
+    <div class="opciones">
+      <button class="correcto" onclick="responder(true)"> Correcto</button>
+      <button class="incorrecto" onclick="responder(false)"> Incorrecto</button>
+    </div>
+    <p id="feedback"></p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>© 2025 -Sistema Articulación UUMR</strong><br> Hecho por ANSA Y NYGD</p>
+  </footer>
+
+  <!-- AUDIOS Y LIBRERÍAS -->
+  <audio id="audio-sonido"></audio>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="../js/fricativo.js"></script>
+
+</body>
+</html>
